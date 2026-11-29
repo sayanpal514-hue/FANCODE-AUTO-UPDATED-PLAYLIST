@@ -1,13 +1,10 @@
 #EXTM3U
-#DATE:- 30-11-2026 00:45
+#DATE:- 30-11-2026 00:50
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1 tvg-id="4250616" tvg-name="Bos Vs Ny" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/5_web.png" tvg-language="English" group-title="Golf",ENG | Bos Vs Ny
 https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251060" tvg-name="Desert Vipers Vs Gulf Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251060_53162_DV_GG_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Desert Vipers Vs Gulf Giants
-https://in-mc-vod.fancode.com/mumbai/4251060_english_hls_019900125550056_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251311" tvg-name="Fim Awards Ceremony" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg" tvg-language="English" group-title="MotoGP",ENG | Fim Awards Ceremony
 https://in-mc-vod.fancode.com/mumbai/4251311_english_hls_7a5520d98854349_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
