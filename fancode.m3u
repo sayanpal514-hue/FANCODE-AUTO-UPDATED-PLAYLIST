@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 29-11-2026 21:45
+#DATE:- 29-11-2026 21:50
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -20,3 +20,6 @@ https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_
 
 #EXTINF:-1 tvg-id="4251202" tvg-name="F1 Kids 2026" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1_Kids_China_GP_web_1777734590623.jpg" tvg-language="English" group-title="Motorsports",ENG | F1 Kids 2026
 https://in-mc-flive.fancode.com/mumbai/4251202_english_dash_9311_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251311" tvg-name="Fim Awards Ceremony" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg" tvg-language="English" group-title="MotoGP",ENG | Fim Awards Ceremony
+https://in-mc-vod.fancode.com/mumbai/4251311_english_hls_7a5520d98854349_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
