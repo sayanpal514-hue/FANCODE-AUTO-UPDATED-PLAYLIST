@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 29-11-2026 22:55
+#DATE:- 29-11-2026 23:00
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -11,9 +11,6 @@ https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_
 
 #EXTINF:-1 tvg-id="4251060" tvg-name="Desert Vipers Vs Gulf Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251060_53162_DV_GG_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Desert Vipers Vs Gulf Giants
 https://in-mc-vod.fancode.com/mumbai/4251060_english_hls_019900125550056_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251119" tvg-name="Rcd Mallorca Vs Castellón" tvg-logo="https://images.fancode.com/aig/match/v1795678540543/4251119_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Rcd Mallorca Vs Castellón
-https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251202" tvg-name="F1 Kids 2026" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1_Kids_China_GP_web_1777734590623.jpg" tvg-language="English" group-title="Motorsports",ENG | F1 Kids 2026
 https://in-mc-flive.fancode.com/mumbai/4251202_english_dash_9311_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
