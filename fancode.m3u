@@ -1,10 +1,7 @@
 #EXTM3U
-#DATE:- 02-12-2026 20:05
+#DATE:- 02-12-2026 20:10
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
-
-#EXTINF:-1 tvg-id="4248775" tvg-name="Port Fc Vs Kashima Antlers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248775_53053_PFC_ANL_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Port Fc Vs Kashima Antlers
-https://in-mc-vod.fancode.com/mumbai/4248775_english_hls_a369698b4548768_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251064" tvg-name="Dubai Capitals Vs Mi Emirates" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251064_53162_DC_MIE_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Dubai Capitals Vs Mi Emirates
 https://in-mc-vod.fancode.com/mumbai/4251064_english_hls_3e3ab8dabb50277_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
