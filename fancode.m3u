@@ -1,10 +1,7 @@
 #EXTM3U
-#DATE:- 03-12-2026 18:45
+#DATE:- 03-12-2026 18:50
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
-
-#EXTINF:-1 tvg-id="4249044" tvg-name="Adelaide United Vs Bg Pathum United" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249044_53057_ADL_PNU_fc-web_1789025065771.jpg" tvg-language="English" group-title="Football",ENG | Adelaide United Vs Bg Pathum United
-https://in-mc-vod.fancode.com/mumbai/4249044_english_hls_a1d51b555550171_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4249047" tvg-name="Kitchee Sc Vs Kuching City Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249047_53057_KIT_KFC_fc-web_1789025065654.jpg" tvg-language="English" group-title="Football",ENG | Kitchee Sc Vs Kuching City Fc
 https://in-mc-vod.fancode.com/mumbai/4249047_english_hls_17242df7cd54066_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
