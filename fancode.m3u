@@ -1,16 +1,10 @@
 #EXTM3U
-#DATE:- 05-12-2026 00:20
+#DATE:- 05-12-2026 00:25
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
-#EXTINF:-1 tvg-id="4250920" tvg-name="Muscat Shaheens  Women Vs Oca Strikers Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Cricket",ENG | Muscat Shaheens  Women Vs Oca Strikers Women
-https://in-mc-vod.fancode.com/mumbai/4250920_english_hls_3e10d6933f18301_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
 #EXTINF:-1 tvg-id="4250980" tvg-name="Al Nassr Fc Vs Al Qadsiah Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250980_53025_ANF_ALQ_FC-App_1795077051553.png" tvg-language="English" group-title="Football",ENG | Al Nassr Fc Vs Al Qadsiah Fc
 https://in-mc-vod.fancode.com/mumbai/4250980_english_hls_032367d14525747_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251066" tvg-name="Desert Vipers Vs Sharjah Warriorz" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251066_53162_DV_SW_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Desert Vipers Vs Sharjah Warriorz
-https://in-mc-vod.fancode.com/mumbai/4251066_english_hls_4c344897481406_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251153" tvg-name="Day 2   World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg" tvg-language="English" group-title="Golf",ENG | Day 2   World Feed
 https://in-mc-vod.fancode.com/mumbai/4251153_english_hls_94ba410d486460_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
