@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 04-12-2026 13:00
+#DATE:- 04-12-2026 13:05
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -14,9 +14,6 @@ https://in-mc-vod.fancode.com/mumbai/4251174_english_hls_0690411d3d75945_1ta-di_
 
 #EXTINF:-1 tvg-id="4251175" tvg-name="Namibia Vs Uganda" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251175_53172_NAM_UGA_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Namibia Vs Uganda
 https://in-mc-vod.fancode.com/mumbai/4251175_english_hls_358f42e95f77762_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251317" tvg-name="Bhutan Vs Nepal A" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Bhutan Vs Nepal A
-https://in-mc-vod.fancode.com/mumbai/4251317_english_hls_a6912d29588142_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251318" tvg-name="Thailand Vs Maldives" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_THA_MDV_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Thailand Vs Maldives
 https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
