@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 05-12-2026 12:45
+#DATE:- 05-12-2026 12:50
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -11,3 +11,6 @@ https://in-mc-vod.fancode.com/mumbai/4251176_english_hls_6a83c9d69310054_1ta-di_
 
 #EXTINF:-1 tvg-id="4251177" tvg-name="Canada Vs Kuwait" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251177_53172_KUW_CAN_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Canada Vs Kuwait
 https://in-mc-vod.fancode.com/mumbai/4251177_english_hls_e6cd81359a15764_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251320" tvg-name="Nepal A Vs Thailand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251320_53177_NEP-A_THA_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Nepal A Vs Thailand
+https://in-mc-vod.fancode.com/mumbai/4251320_english_hls_9e95a5483080687_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
