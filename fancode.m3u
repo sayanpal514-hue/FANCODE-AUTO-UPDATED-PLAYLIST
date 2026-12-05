@@ -1,10 +1,13 @@
 #EXTM3U
-#DATE:- 05-12-2026 22:30
+#DATE:- 05-12-2026 22:35
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1 tvg-id="4247710" tvg-name="Rayo Vallecano Vs Levante" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247710_53004_RVL_LET_FC-App.png" tvg-language="English" group-title="Football",ENG | Rayo Vallecano Vs Levante
 https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247710_english_757098/ad-drm-h264/master.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4247712" tvg-name="Villarreal Cf Vs Real Sociedad" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247712_53004_VIL_RS_FC-App.png" tvg-language="English" group-title="Football",ENG | Villarreal Cf Vs Real Sociedad
+https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247712_english_853235/ad-drm-h264/master.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250022" tvg-name="Stoke City F.c. Vs Queens Park Rangers F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250022_52993_STK_QPR_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Stoke City F.c. Vs Queens Park Rangers F.c.
 https://in-mc-vod.fancode.com/mumbai/4250022_english_hls_a6a3148a6f97118_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
