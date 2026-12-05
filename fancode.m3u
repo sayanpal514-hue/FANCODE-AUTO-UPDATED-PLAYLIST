@@ -1,7 +1,10 @@
 #EXTM3U
-#DATE:- 05-12-2026 14:10
+#DATE:- 05-12-2026 14:15
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
+
+#EXTINF:-1 tvg-id="4249866" tvg-name="Western Sydney Wanderers Vs Perth Glory" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249866_53101_SYW_PG_fc-Web_1792223292198.jpg" tvg-language="English" group-title="Football",ENG | Western Sydney Wanderers Vs Perth Glory
+https://in-mc-vod.fancode.com/mumbai/4249866_english_hls_ce07c4c93a74585_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250429" tvg-name="Perth Scorchers Women Vs Sydney Sixers Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WBBL_1796304689833.jpg" tvg-language="English" group-title="Cricket",ENG | Perth Scorchers Women Vs Sydney Sixers Women
 https://in-mc-vod.fancode.com/mumbai/4250429_english_hls_bb65b3e9688148_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
