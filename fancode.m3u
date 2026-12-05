@@ -1,10 +1,7 @@
 #EXTM3U
-#DATE:- 05-12-2026 19:10
+#DATE:- 05-12-2026 19:15
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
-
-#EXTINF:-1 tvg-id="139664" tvg-name="Sprint Race" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg" tvg-language="English" group-title="Motorsports",ENG | Sprint Race
-https://in-mc-flive.fancode.com/mumbai/139664_english_dash_79120_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4247714" tvg-name="Racing Club De Santander Vs Deportivo De La Coruna" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247714_53004_RAC_COR_FC-App.png" tvg-language="English" group-title="Football",ENG | Racing Club De Santander Vs Deportivo De La Coruna
 https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/master.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
