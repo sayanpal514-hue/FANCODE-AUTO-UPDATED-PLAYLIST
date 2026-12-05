@@ -1,44 +1,11 @@
 {
   "name": "Fancode Live Matches Data in Json",
   "telegram": "t.me/sportlink10",
-  "last update time": "09:00:57 PM 05-12-2026",
-  "total_matches": 7,
-  "live_matches": 7,
+  "last update time": "09:05:57 PM 05-12-2026",
+  "total_matches": 5,
+  "live_matches": 5,
   "upcoming_matches": 0,
   "matches": [
-    {
-      "category": "Formula 1",
-      "title": "Qualifying",
-      "tournament": null,
-      "match_id": "139530",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-flive.fancode.com/mumbai/139530_english_dash_99236_1drmta-di_h264/index.mpd",
-        "fancode_cdn": "https://in-mc-flive.fancode.com/mumbai/139530_english_dash_99236_1drmta-di_h264/index.mpd",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "https://in-mc-flive.fancode.com/mumbai/139530_english_dash_99236_1drmta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-flive.fancode.com/mumbai/139530_english_dash_99236_1drmta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-flive.fancode.com/mumbai/139530_english_dash_99236_1drmta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-flive.fancode.com/mumbai/139530_english_dash_99236_1drmta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-flive.fancode.com/mumbai/139530_english_dash_99236_1drmta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-flive.fancode.com/mumbai/139530_english_dash_99236_1drmta-di_h264/1080p.m3u8"
-          },
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
     {
       "category": "Football",
       "title": "Rayo Vallecano Vs Levante",
@@ -65,39 +32,6 @@
             "540p": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247710_english_757098/ad-drm-h264/540p.m3u8",
             "720p": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247710_english_757098/ad-drm-h264/720p.m3u8",
             "1080p": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247710_english_757098/ad-drm-h264/1080p.m3u8"
-          },
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Racing Club De Santander Vs Deportivo De La Coruna",
-      "tournament": null,
-      "match_id": "4247714",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247714_53004_RAC_COR_FC-App.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/master.mpd",
-        "fancode_cdn": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/master.mpd",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/240p.m3u8",
-            "360p": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/360p.m3u8",
-            "480p": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/480p.m3u8",
-            "540p": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/540p.m3u8",
-            "720p": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/720p.m3u8",
-            "1080p": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/1080p.m3u8"
           },
           "cookie": null,
           "expires": null,
