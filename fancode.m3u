@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 05-12-2026 19:30
+#DATE:- 05-12-2026 19:35
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -11,3 +11,6 @@ https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-
 
 #EXTINF:-1 tvg-id="4250021" tvg-name="Bolton Wanderers Vs Blackburn Rovers F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250021_52993_BOL_BLK_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Bolton Wanderers Vs Blackburn Rovers F.c.
 https://in-mc-vod.fancode.com/mumbai/4250021_english_hls_d4eabbc2a078349_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251067" tvg-name="Abu Dhabi Knight Riders Vs Gulf Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251067_53162_ADKR_GG_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Abu Dhabi Knight Riders Vs Gulf Giants
+https://in-mc-vod.fancode.com/mumbai/4251067_english_hls_2970bc51d028590_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
