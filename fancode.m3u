@@ -1,16 +1,10 @@
 #EXTM3U
-#DATE:- 05-12-2026 21:00
+#DATE:- 05-12-2026 21:05
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
-#EXTINF:-1 tvg-id="139530" tvg-name="Qualifying" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" tvg-language="English" group-title="Formula 1",ENG | Qualifying
-https://in-mc-flive.fancode.com/mumbai/139530_english_dash_99236_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
 #EXTINF:-1 tvg-id="4247710" tvg-name="Rayo Vallecano Vs Levante" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247710_53004_RVL_LET_FC-App.png" tvg-language="English" group-title="Football",ENG | Rayo Vallecano Vs Levante
 https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247710_english_757098/ad-drm-h264/master.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4247714" tvg-name="Racing Club De Santander Vs Deportivo De La Coruna" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247714_53004_RAC_COR_FC-App.png" tvg-language="English" group-title="Football",ENG | Racing Club De Santander Vs Deportivo De La Coruna
-https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247714_english_251202/ad-drm-h264/master.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250022" tvg-name="Stoke City F.c. Vs Queens Park Rangers F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250022_52993_STK_QPR_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Stoke City F.c. Vs Queens Park Rangers F.c.
 https://in-mc-vod.fancode.com/mumbai/4250022_english_hls_a6a3148a6f97118_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
