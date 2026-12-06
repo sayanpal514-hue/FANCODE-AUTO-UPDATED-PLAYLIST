@@ -1,7 +1,10 @@
 #EXTM3U
-#DATE:- 06-12-2026 22:30
+#DATE:- 06-12-2026 22:35
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
+
+#EXTINF:-1 tvg-id="4247711" tvg-name="Getafe Cf Vs Valencia Cf" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247711_53004_GEF_VAL_FC-App.png" tvg-language="English" group-title="Football",ENG | Getafe Cf Vs Valencia Cf
+https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247711_english_850428/ad-drm-h264/master.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250923" tvg-name="Wadi Kabir Royals Women Vs Danube Titans  Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Cricket",ENG | Wadi Kabir Royals Women Vs Danube Titans  Women
 https://in-mc-vod.fancode.com/mumbai/4250923_english_hls_15fbb393fe54533_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
