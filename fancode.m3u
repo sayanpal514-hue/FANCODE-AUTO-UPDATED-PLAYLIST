@@ -1,7 +1,10 @@
 #EXTM3U
-#DATE:- 06-12-2026 14:55
+#DATE:- 06-12-2026 15:00
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1 tvg-id="139665" tvg-name="Feature Race" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg" tvg-language="English" group-title="Motorsports",ENG | Feature Race
 https://in-mc-flive.fancode.com/mumbai/139665_english_dash_5260_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251068" tvg-name="Mi Emirates Vs Sharjah Warriorz" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Mi Emirates Vs Sharjah Warriorz
+https://in-mc-vod.fancode.com/mumbai/4251068_english_hls_d697d6477b3740_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
