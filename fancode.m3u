@@ -1,10 +1,7 @@
 #EXTM3U
-#DATE:- 07-12-2026 02:55
+#DATE:- 07-12-2026 03:00
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1 tvg-id="4247715" tvg-name="Atletico De Madrid Vs Real Betis" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247715_53004_ATM_RB_FC-App.png" tvg-language="English" group-title="Football",ENG | Atletico De Madrid Vs Real Betis
 https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247715_english_705765/ad-drm-h264/master.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251155" tvg-name="Day 4   World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg" tvg-language="English" group-title="Golf",ENG | Day 4   World Feed
-https://in-mc-vod.fancode.com/mumbai/4251155_english_hls_72dc693e8037702_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
