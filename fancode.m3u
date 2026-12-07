@@ -1,13 +1,7 @@
 #EXTM3U
-#DATE:- 07-12-2026 23:55
+#DATE:- 08-12-2026 00:00
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
-
-#EXTINF:-1 tvg-id="4248761" tvg-name="Al Wasl F.c. Vs Al Ittihad" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248761_53053_AWS_ITT_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Al Wasl F.c. Vs Al Ittihad
-https://in-mc-vod.fancode.com/mumbai/4248761_english_hls_7a92bb2d193930_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4248762" tvg-name="Al Qadisiyah Vs Al Shamal" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Al-Qadsiah-vs-Al-Shamal-Old-card.jpg" tvg-language="English" group-title="Football",ENG | Al Qadisiyah Vs Al Shamal
-https://in-mc-vod.fancode.com/mumbai/4248762_english_hls_98bc52710646188_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4248763" tvg-name="Esteghlal Fc Vs Pfc Neftchi" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248763_53053_ESG_NB_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Esteghlal Fc Vs Pfc Neftchi
 https://in-mc-vod.fancode.com/mumbai/4248763_english_hls_c9570f72671385_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
