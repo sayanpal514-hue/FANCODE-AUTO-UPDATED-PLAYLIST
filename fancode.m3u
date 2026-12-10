@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 10-12-2026 19:25
+#DATE:- 10-12-2026 19:30
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -12,8 +12,5 @@ https://in-mc-vod.fancode.com/mumbai/4251157_english_hls_b13a8e1f1785328_1ta-di_
 #EXTINF:-1 tvg-id="4251339" tvg-name="Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 1
 https://in-mc-vod.fancode.com/mumbai/4251339_english_hls_3c0c0ea82183662_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251340" tvg-name="Court 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-lakshya-sen-Web_1796902356391.png" tvg-language="English" group-title="Badminton",ENG | Court 2
+#EXTINF:-1 tvg-id="4251340" tvg-name="Court 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 2
 https://in-mc-vod.fancode.com/mumbai/4251340_english_hls_e0b106dd2765779_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251561" tvg-name="Up Challengers Vs Chennai Kings" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Cricket",ENG | Up Challengers Vs Chennai Kings
-https://in-mc-vod.fancode.com/mumbai/4251561_english_hls_19340b6daf52488_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
