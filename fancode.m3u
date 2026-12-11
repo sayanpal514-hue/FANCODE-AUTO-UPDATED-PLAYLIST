@@ -1,10 +1,13 @@
 #EXTM3U
-#DATE:- 12-12-2026 01:25
+#DATE:- 12-12-2026 01:30
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1 tvg-id="4247723" tvg-name="Elche Cf Vs Sevilla Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247723_53004_ELC_SEV_FC-App.png" tvg-language="English" group-title="Football",ENG | Elche Cf Vs Sevilla Fc
 https://in-mc-flive.fancode.com/mumbai/4247723_english_dash_33374_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4250026" tvg-name="Bolton Wanderers Vs Wrexham A.f.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250026_52993_BOL_WRX_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Bolton Wanderers Vs Wrexham A.f.c.
+https://in-mc-vod.fancode.com/mumbai/4250026_english_hls_8351ea40f729936_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250776" tvg-name="Everton Women Vs Arsenal Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250776_53038_EVE-W_ARS-W_fc-app.jpg" tvg-language="English" group-title="Football",ENG | Everton Women Vs Arsenal Women
 https://in-mc-vod.fancode.com/mumbai/4250776_english_hls_68eac4991115835_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
