@@ -1,11 +1,44 @@
 {
   "name": "Fancode Live Matches Data in Json",
   "telegram": "t.me/sportlink10",
-  "last update time": "12:55:57 AM 12-12-2026",
+  "last update time": "01:00:58 AM 12-12-2026",
   "total_matches": 6,
   "live_matches": 6,
   "upcoming_matches": 0,
   "matches": [
+    {
+      "category": "Football",
+      "title": "Elche Cf Vs Sevilla Fc",
+      "tournament": null,
+      "match_id": "4247723",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247723_53004_ELC_SEV_FC-App.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-flive.fancode.com/mumbai/4247723_english_dash_33374_1drmta-di_h264/index.mpd",
+        "fancode_cdn": "https://in-mc-flive.fancode.com/mumbai/4247723_english_dash_33374_1drmta-di_h264/index.mpd",
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-flive.fancode.com/mumbai/4247723_english_dash_33374_1drmta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-flive.fancode.com/mumbai/4247723_english_dash_33374_1drmta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-flive.fancode.com/mumbai/4247723_english_dash_33374_1drmta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-flive.fancode.com/mumbai/4247723_english_dash_33374_1drmta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-flive.fancode.com/mumbai/4247723_english_dash_33374_1drmta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-flive.fancode.com/mumbai/4247723_english_dash_33374_1drmta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
+    },
     {
       "category": "Football",
       "title": "Everton Women Vs Arsenal Women",
@@ -98,39 +131,6 @@
             "540p": "https://in-mc-vod.fancode.com/mumbai/4250890_english_hls_523d92121216302_2ta-di_h264/540p.m3u8",
             "720p": "https://in-mc-vod.fancode.com/mumbai/4250890_english_hls_523d92121216302_2ta-di_h264/720p.m3u8",
             "1080p": "https://in-mc-vod.fancode.com/mumbai/4250890_english_hls_523d92121216302_2ta-di_h264/1080p.m3u8"
-          },
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
-    {
-      "category": "Cricket",
-      "title": "Danube Titans  Women Vs Oca Strikers Women",
-      "tournament": null,
-      "match_id": "4250926",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250926_english_hls_292a2fd38978060_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250926_english_hls_292a2fd38978060_1ta-di_h264/index.m3u8",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "https://in-mc-vod.fancode.com/mumbai/4250926_english_hls_292a2fd38978060_1ta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-vod.fancode.com/mumbai/4250926_english_hls_292a2fd38978060_1ta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-vod.fancode.com/mumbai/4250926_english_hls_292a2fd38978060_1ta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-vod.fancode.com/mumbai/4250926_english_hls_292a2fd38978060_1ta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-vod.fancode.com/mumbai/4250926_english_hls_292a2fd38978060_1ta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250926_english_hls_292a2fd38978060_1ta-di_h264/1080p.m3u8"
           },
           "cookie": null,
           "expires": null,
