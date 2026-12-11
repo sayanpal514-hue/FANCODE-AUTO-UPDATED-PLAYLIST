@@ -1,7 +1,10 @@
 #EXTM3U
-#DATE:- 11-12-2026 13:55
+#DATE:- 11-12-2026 14:00
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
+
+#EXTINF:-1 tvg-id="4249868" tvg-name="Adelaide United Vs Macarthur" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249868_53101_ADL_MAC_fc-Web_1792223293027.jpg" tvg-language="English" group-title="Football",ENG | Adelaide United Vs Macarthur
+https://in-mc-flive.fancode.com/mumbai/4249868_english_dash_95708_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251328" tvg-name="Bhutan Vs Thailand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251322_53177_BHU_THA_fc-web.jpg" tvg-language="English" group-title="Cricket",ENG | Bhutan Vs Thailand
 https://in-mc-vod.fancode.com/mumbai/4251328_english_hls_ee4fff198e17593_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
