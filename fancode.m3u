@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 12-12-2026 19:25
+#DATE:- 12-12-2026 19:30
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -12,11 +12,11 @@ https://in-mc-vod.fancode.com/mumbai/4250027_english_hls_5914ea8d763775_1ta-di_h
 #EXTINF:-1 tvg-id="4250778" tvg-name="Chelsea F.c. Women Vs London City Lionesses" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250778_53038_CHE-W_LCL_fc-app.jpg" tvg-language="English" group-title="Football",ENG | Chelsea F.c. Women Vs London City Lionesses
 https://in-mc-vod.fancode.com/mumbai/4250778_english_hls_6c1c1779ad85157_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
+#EXTINF:-1 tvg-id="4251075" tvg-name="Desert Vipers Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251075_53162_DV_ADKR_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Desert Vipers Vs Abu Dhabi Knight Riders
+https://in-mc-vod.fancode.com/mumbai/4251075_english_hls_caea77925577668_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
 #EXTINF:-1 tvg-id="4251098" tvg-name="Ias Invincibles Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251098_53163_IAI_YSG_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Ias Invincibles Vs Yalla Shabab Giants
 https://in-mc-vod.fancode.com/mumbai/4251098_english_hls_761db8943e19409_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251346" tvg-name="Semi Final 2: Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Semi Final 2: Court 1
-https://in-mc-vod.fancode.com/mumbai/4251346_english_hls_299828e0d07657_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251569" tvg-name="Mumbai Xtreme Vs Delhi Legends" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Cricket",ENG | Mumbai Xtreme Vs Delhi Legends
 https://in-mc-vod.fancode.com/mumbai/4251569_english_hls_8471a395a937241_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
