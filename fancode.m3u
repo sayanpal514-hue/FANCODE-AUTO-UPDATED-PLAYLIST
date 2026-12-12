@@ -1,10 +1,7 @@
 #EXTM3U
-#DATE:- 12-12-2026 16:45
+#DATE:- 12-12-2026 16:50
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
-
-#EXTINF:-1 tvg-id="4249872" tvg-name="Melbourne Victory Vs Newcastle Jets" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249872_53101_MLV_NJ_fc-Web_1792223292531.jpg" tvg-language="English" group-title="Football",ENG | Melbourne Victory Vs Newcastle Jets
-https://in-mc-vod.fancode.com/mumbai/4249872_english_hls_d5144b075b20933_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251098" tvg-name="Ias Invincibles Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251098_53163_IAI_YSG_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Ias Invincibles Vs Yalla Shabab Giants
 https://in-mc-vod.fancode.com/mumbai/4251098_english_hls_761db8943e19409_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -17,3 +14,6 @@ https://in-mc-vod.fancode.com/mumbai/4251346_english_hls_299828e0d07657_2ta-di_h
 
 #EXTINF:-1 tvg-id="4251568" tvg-name="Bengaluru Thunders Vs Up Challengers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Cricket",ENG | Bengaluru Thunders Vs Up Challengers
 https://in-mc-vod.fancode.com/mumbai/4251568_english_hls_db009152b654463_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251569" tvg-name="Mumbai Xtreme Vs Delhi Legends" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Cricket",ENG | Mumbai Xtreme Vs Delhi Legends
+https://in-mc-vod.fancode.com/mumbai/4251569_english_hls_8471a395a937241_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
