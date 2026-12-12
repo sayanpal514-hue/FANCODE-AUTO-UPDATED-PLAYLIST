@@ -1,9 +1,9 @@
 {
   "name": "Fancode Live Matches Data in Json",
   "telegram": "t.me/sportlink10",
-  "last update time": "08:50:57 PM 12-12-2026",
-  "total_matches": 5,
-  "live_matches": 5,
+  "last update time": "08:55:57 PM 12-12-2026",
+  "total_matches": 6,
+  "live_matches": 6,
   "upcoming_matches": 0,
   "matches": [
     {
@@ -164,6 +164,39 @@
             "540p": "https://in-mc-vod.fancode.com/mumbai/4251204_english_hls_90475d846c97820_1ta-di_h264/540p.m3u8",
             "720p": "https://in-mc-vod.fancode.com/mumbai/4251204_english_hls_90475d846c97820_1ta-di_h264/720p.m3u8",
             "1080p": "https://in-mc-vod.fancode.com/mumbai/4251204_english_hls_90475d846c97820_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
+    },
+    {
+      "category": "Kabaddi",
+      "title": "Rajkot Rangers Vs Surat Stallions",
+      "tournament": null,
+      "match_id": "4251592",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251592_53186_RR_SS_fc-app.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251592_english_hls_654839346047220_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251592_english_hls_654839346047220_1ta-di_h264/index.m3u8",
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4251592_english_hls_654839346047220_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4251592_english_hls_654839346047220_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4251592_english_hls_654839346047220_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4251592_english_hls_654839346047220_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4251592_english_hls_654839346047220_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251592_english_hls_654839346047220_1ta-di_h264/1080p.m3u8"
           },
           "cookie": null,
           "expires": null,
