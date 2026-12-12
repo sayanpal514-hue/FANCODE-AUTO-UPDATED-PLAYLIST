@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 13-12-2026 01:10
+#DATE:- 13-12-2026 01:15
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -8,9 +8,6 @@ https://in-mc-flive.fancode.com/mumbai/4247718_english_dash_33470_1drmta-di_h264
 
 #EXTINF:-1 tvg-id="4247727" tvg-name="Malaga Vs Fc Barcelona" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-App.png" tvg-language="English" group-title="Football",ENG | Malaga Vs Fc Barcelona
 https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4250656" tvg-name="South Africa Vs Bangladesh" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" tvg-language="English" group-title="Cricket",ENG | South Africa Vs Bangladesh
-https://in-mc-vod.fancode.com/mumbai/4250656_english_hls_728aca479034161_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250892" tvg-name="Day 2   World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" tvg-language="English" group-title="Golf",ENG | Day 2   World Feed
 https://in-mc-vod.fancode.com/mumbai/4250892_english_hls_59a2adc64181715_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
