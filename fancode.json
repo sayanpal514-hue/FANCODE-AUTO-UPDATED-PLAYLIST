@@ -1,9 +1,9 @@
 {
   "name": "Fancode Live Matches Data in Json",
   "telegram": "t.me/sportlink10",
-  "last update time": "01:35:57 AM 13-12-2026",
-  "total_matches": 6,
-  "live_matches": 6,
+  "last update time": "01:40:57 AM 13-12-2026",
+  "total_matches": 5,
+  "live_matches": 5,
   "upcoming_matches": 0,
   "matches": [
     {
@@ -32,39 +32,6 @@
             "540p": "https://in-mc-flive.fancode.com/mumbai/4247718_english_dash_33470_1drmta-di_h264/540p.m3u8",
             "720p": "https://in-mc-flive.fancode.com/mumbai/4247718_english_dash_33470_1drmta-di_h264/720p.m3u8",
             "1080p": "https://in-mc-flive.fancode.com/mumbai/4247718_english_dash_33470_1drmta-di_h264/1080p.m3u8"
-          },
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Malaga Vs Fc Barcelona",
-      "tournament": null,
-      "match_id": "4247727",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-App.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/index.mpd",
-        "fancode_cdn": "https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/index.mpd",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/1080p.m3u8"
           },
           "cookie": null,
           "expires": null,
