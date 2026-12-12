@@ -1,7 +1,10 @@
 #EXTM3U
-#DATE:- 12-12-2026 20:10
+#DATE:- 12-12-2026 20:15
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
+
+#EXTINF:-1 tvg-id="4247721" tvg-name="Villarreal Cf Vs Rayo Vallecano" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247721_53004_VIL_RVL_FC-App.png" tvg-language="English" group-title="Football",ENG | Villarreal Cf Vs Rayo Vallecano
+https://in-mc-flive.fancode.com/mumbai/4247721_english_dash_39229_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4247726" tvg-name="Levante Vs Deportivo Alaves" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247726_53004_LET_ALA_FC-App.png" tvg-language="English" group-title="Football",ENG | Levante Vs Deportivo Alaves
 https://in-mc-flive.fancode.com/mumbai/4247726_english_dash_48120_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
