@@ -1,7 +1,7 @@
 {
   "name": "Fancode Live Matches Data in Json",
   "telegram": "t.me/sportlink10",
-  "last update time": "08:15:57 PM 13-12-2026",
+  "last update time": "08:20:57 PM 13-12-2026",
   "total_matches": 10,
   "live_matches": 10,
   "upcoming_matches": 0,
@@ -41,16 +41,16 @@
     },
     {
       "category": "Football",
-      "title": "Manchester United Women Vs Brighton And Hove Albion Women",
+      "title": "Deportivo De La Coruna Vs Athletic Club",
       "tournament": null,
-      "match_id": "4250779",
+      "match_id": "4247722",
       "status": "LIVE",
       "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250779_53038_MUN-W_BHA-W_fc-app.jpg",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247722_53004_COR_ATH_FC-App.png",
       "language": "ENGLISH",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250779_english_hls_86df9ca17886080_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250779_english_hls_86df9ca17886080_1ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/index.mpd",
+        "fancode_cdn": "https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/index.mpd",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
@@ -59,12 +59,12 @@
       "auto_streams": {
         "ENGLISH": {
           "streams": {
-            "240p": "https://in-mc-vod.fancode.com/mumbai/4250779_english_hls_86df9ca17886080_1ta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-vod.fancode.com/mumbai/4250779_english_hls_86df9ca17886080_1ta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-vod.fancode.com/mumbai/4250779_english_hls_86df9ca17886080_1ta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-vod.fancode.com/mumbai/4250779_english_hls_86df9ca17886080_1ta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-vod.fancode.com/mumbai/4250779_english_hls_86df9ca17886080_1ta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250779_english_hls_86df9ca17886080_1ta-di_h264/1080p.m3u8"
+            "240p": "https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/1080p.m3u8"
           },
           "cookie": null,
           "expires": null,
