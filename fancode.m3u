@@ -1,10 +1,13 @@
 #EXTM3U
-#DATE:- 13-12-2026 22:25
+#DATE:- 13-12-2026 22:30
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1 tvg-id="4247722" tvg-name="Deportivo De La Coruna Vs Athletic Club" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247722_53004_COR_ATH_FC-App.png" tvg-language="English" group-title="Football",ENG | Deportivo De La Coruna Vs Athletic Club
 https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4247724" tvg-name="Real Sociedad Vs Getafe Cf" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247724_53004_RS_GEF_FC-App.png" tvg-language="English" group-title="Football",ENG | Real Sociedad Vs Getafe Cf
+https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250657" tvg-name="Bangladesh Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" tvg-language="English" group-title="Cricket",ENG | Bangladesh Vs South Africa
 https://in-mc-vod.fancode.com/mumbai/4250657_english_hls_d1a5bacb8162085_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
