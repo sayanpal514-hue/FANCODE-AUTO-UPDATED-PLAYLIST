@@ -1,10 +1,7 @@
 #EXTM3U
-#DATE:- 13-12-2026 21:00
+#DATE:- 13-12-2026 21:05
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
-
-#EXTINF:-1 tvg-id="4247719" tvg-name="Atletico De Madrid Vs Valencia Cf" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247719_53004_ATM_VAL_FC-App.png" tvg-language="English" group-title="Football",ENG | Atletico De Madrid Vs Valencia Cf
-https://in-mc-flive.fancode.com/mumbai/4247719_english_dash_31758_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4247722" tvg-name="Deportivo De La Coruna Vs Athletic Club" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247722_53004_COR_ATH_FC-App.png" tvg-language="English" group-title="Football",ENG | Deportivo De La Coruna Vs Athletic Club
 https://in-mc-flive.fancode.com/mumbai/4247722_english_dash_43616_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -26,9 +23,6 @@ https://in-mc-vod.fancode.com/mumbai/4251077_english_hls_81bf4de81243290_1ta-di_
 
 #EXTINF:-1 tvg-id="4251102" tvg-name="Mustafa Fragrance House Strikers Vs Muscat Thunderers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251102_53163_MFR_MUT_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Mustafa Fragrance House Strikers Vs Muscat Thunderers
 https://in-mc-vod.fancode.com/mumbai/4251102_english_hls_1c14a5e13477842_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251314" tvg-name="Eibar Vs Sporting De Gijón" tvg-logo="https://images.fancode.com/aig/match/v1797164445597/4251314_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Eibar Vs Sporting De Gijón
-https://in-mc-vod.fancode.com/mumbai/4251314_english_hls_99e8ab97dc61561_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251315" tvg-name="Granada Vs Girona Fc" tvg-logo="https://images.fancode.com/aig/match/v1797164445597/4251315_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Granada Vs Girona Fc
 https://in-mc-vod.fancode.com/mumbai/4251315_english_hls_bf74907f9e96386_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
