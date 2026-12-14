@@ -1,23 +1,23 @@
 {
   "name": "Fancode Live Matches Data in Json",
   "telegram": "t.me/sportlink10",
-  "last update time": "07:30:57 AM 14-12-2026",
-  "total_matches": 3,
-  "live_matches": 3,
+  "last update time": "07:35:57 AM 14-12-2026",
+  "total_matches": 2,
+  "live_matches": 2,
   "upcoming_matches": 0,
   "matches": [
     {
-      "category": "Football",
-      "title": "Real Sociedad Vs Getafe Cf",
+      "category": "Cricket",
+      "title": "South Australian Scorpions Vs Western Australia Women",
       "tournament": null,
-      "match_id": "4247724",
+      "match_id": "4249534",
       "status": "LIVE",
       "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247724_53004_RS_GEF_FC-App.png",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249534_53075_SAU-W_WA-W_fc-web.jpg",
       "language": "ENGLISH",
       "streams": {
-        "primary": "https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/index.mpd",
-        "fancode_cdn": "https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/index.mpd",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
@@ -26,12 +26,12 @@
       "auto_streams": {
         "ENGLISH": {
           "streams": {
-            "240p": "https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/1080p.m3u8"
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/1080p.m3u8"
           },
           "cookie": null,
           "expires": null,
@@ -40,17 +40,17 @@
       }
     },
     {
-      "category": "Football",
-      "title": "Real Madrid Vs Ca Osasuna",
+      "category": "Hockey",
+      "title": "Argentina Women Vs Great Britain Women",
       "tournament": null,
-      "match_id": "4247725",
+      "match_id": "4251425",
       "status": "LIVE",
       "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247725_53004_RM_OSN_FC-App.png",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251425_53183_ARG-W_GBR-W_FC-App.jpg",
       "language": "ENGLISH",
       "streams": {
-        "primary": "https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/index.mpd",
-        "fancode_cdn": "https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/index.mpd",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251425_english_hls_15505404f913062_2ta-di_h264/index.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251425_english_hls_15505404f913062_2ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
@@ -59,45 +59,12 @@
       "auto_streams": {
         "ENGLISH": {
           "streams": {
-            "240p": "https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/1080p.m3u8"
-          },
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
-    {
-      "category": "Golf",
-      "title": "Day 3   World Feed",
-      "tournament": null,
-      "match_id": "4250894",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250894_english_hls_1a286f23b088051_2ta-di_h264/index.m3u8",
-        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250894_english_hls_1a286f23b088051_2ta-di_h264/index.m3u8",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "https://in-mc-vod.fancode.com/mumbai/4250894_english_hls_1a286f23b088051_2ta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-vod.fancode.com/mumbai/4250894_english_hls_1a286f23b088051_2ta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-vod.fancode.com/mumbai/4250894_english_hls_1a286f23b088051_2ta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-vod.fancode.com/mumbai/4250894_english_hls_1a286f23b088051_2ta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-vod.fancode.com/mumbai/4250894_english_hls_1a286f23b088051_2ta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250894_english_hls_1a286f23b088051_2ta-di_h264/1080p.m3u8"
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4251425_english_hls_15505404f913062_2ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4251425_english_hls_15505404f913062_2ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4251425_english_hls_15505404f913062_2ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4251425_english_hls_15505404f913062_2ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4251425_english_hls_15505404f913062_2ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251425_english_hls_15505404f913062_2ta-di_h264/1080p.m3u8"
           },
           "cookie": null,
           "expires": null,
