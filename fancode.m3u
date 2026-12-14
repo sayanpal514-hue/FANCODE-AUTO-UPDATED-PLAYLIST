@@ -1,10 +1,7 @@
 #EXTM3U
-#DATE:- 14-12-2026 12:05
+#DATE:- 14-12-2026 12:10
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
-
-#EXTINF:-1 tvg-id="4249534" tvg-name="South Australian Scorpions Vs Western Australia Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249534_53075_SAU-W_WA-W_fc-web.jpg" tvg-language="English" group-title="Cricket",ENG | South Australian Scorpions Vs Western Australia Women
-https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251190" tvg-name="Jersey Vs Namibia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251190_53172_JSY_NAM_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Jersey Vs Namibia
 https://in-mc-vod.fancode.com/mumbai/4251190_english_hls_56fdf5ad2663639_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
