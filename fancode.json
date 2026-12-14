@@ -1,9 +1,9 @@
 {
   "name": "Fancode Live Matches Data in Json",
   "telegram": "t.me/sportlink10",
-  "last update time": "04:50:57 PM 14-12-2026",
-  "total_matches": 2,
-  "live_matches": 2,
+  "last update time": "04:55:57 PM 14-12-2026",
+  "total_matches": 3,
+  "live_matches": 3,
   "upcoming_matches": 0,
   "matches": [
     {
@@ -41,16 +41,16 @@
     },
     {
       "category": "Cricket",
-      "title": "Chennai Kings Vs Up Challengers",
+      "title": "Bihar Yoddhas Vs Delhi Legends",
       "tournament": null,
-      "match_id": "4251576",
+      "match_id": "4251577",
       "status": "LIVE",
       "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
       "language": "ENGLISH",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251576_english_hls_cd3b74ad9532539_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251576_english_hls_cd3b74ad9532539_1ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251577_english_hls_873fae8f3b30394_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251577_english_hls_873fae8f3b30394_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
@@ -59,12 +59,45 @@
       "auto_streams": {
         "ENGLISH": {
           "streams": {
-            "240p": "https://in-mc-vod.fancode.com/mumbai/4251576_english_hls_cd3b74ad9532539_1ta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-vod.fancode.com/mumbai/4251576_english_hls_cd3b74ad9532539_1ta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-vod.fancode.com/mumbai/4251576_english_hls_cd3b74ad9532539_1ta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-vod.fancode.com/mumbai/4251576_english_hls_cd3b74ad9532539_1ta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-vod.fancode.com/mumbai/4251576_english_hls_cd3b74ad9532539_1ta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251576_english_hls_cd3b74ad9532539_1ta-di_h264/1080p.m3u8"
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4251577_english_hls_873fae8f3b30394_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4251577_english_hls_873fae8f3b30394_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4251577_english_hls_873fae8f3b30394_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4251577_english_hls_873fae8f3b30394_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4251577_english_hls_873fae8f3b30394_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251577_english_hls_873fae8f3b30394_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "Jwala Kings Vs Vedanta Royal",
+      "tournament": null,
+      "match_id": "4251644",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/index.m3u8",
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251644_english_hls_2b69f82e0071660_1ta-di_h264/1080p.m3u8"
           },
           "cookie": null,
           "expires": null,
