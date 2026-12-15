@@ -1,10 +1,7 @@
 #EXTM3U
-#DATE:- 15-12-2026 16:25
+#DATE:- 15-12-2026 16:30
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
-
-#EXTINF:-1 tvg-id="4249839" tvg-name="Adelaide United Vs Brisbane Roar" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249839_53101_ADL_BRB_fc-Web_1792223292102.jpg" tvg-language="English" group-title="Football",ENG | Adelaide United Vs Brisbane Roar
-https://in-mc-vod.fancode.com/mumbai/4249839_english_hls_47e3f9581a38311_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251268" tvg-name="Sydney Sixers Vs Brisbane Heat" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251268_53175_HEA_SIX_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Sydney Sixers Vs Brisbane Heat
 https://in-mc-vod.fancode.com/mumbai/4251268_english_hls_f5bffbe6125429_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
