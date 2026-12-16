@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 17-12-2026 01:50
+#DATE:- 17-12-2026 01:55
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -35,9 +35,6 @@ https://in-mc-vod.fancode.com/mumbai/4250738_english_hls_5dc26e50c240584_1ta-di_
 
 #EXTINF:-1 tvg-id="4250739" tvg-name="Liverpool Vs Bournemouth" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250739_53016_LIV_BOU_fc-app.png" tvg-language="English" group-title="Football",ENG | Liverpool Vs Bournemouth
 https://in-mc-vod.fancode.com/mumbai/4250739_english_hls_2d636bb6b447747_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251359" tvg-name="Spain Vs Netherlands" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" tvg-language="English" group-title="Hockey",ENG | Spain Vs Netherlands
-https://in-mc-vod.fancode.com/mumbai/4251359_english_hls_99047ddfec74162_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251500" tvg-name="Mirandés Vs Deportivo De La Coruna" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251500_53185_MIR_COR_FC-App.png" tvg-language="English" group-title="Football",ENG | Mirandés Vs Deportivo De La Coruna
 https://in-mc-vod.fancode.com/mumbai/4251500_english_hls_ba57a5b51e84659_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
