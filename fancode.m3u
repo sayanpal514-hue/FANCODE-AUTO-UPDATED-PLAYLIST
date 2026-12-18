@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 18-12-2026 11:50
+#DATE:- 18-12-2026 11:55
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -17,3 +17,6 @@ https://in-mc-vod.fancode.com/mumbai/4251669_english_hls_acac62378670725_1ta-di_
 
 #EXTINF:-1 tvg-id="4251677" tvg-name="Thailand Vs Singapore" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png" tvg-language="English" group-title="Cricket",ENG | Thailand Vs Singapore
 https://in-mc-vod.fancode.com/mumbai/4251677_english_hls_ecad4743fe23096_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251678" tvg-name="Philippines Vs Thailand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png" tvg-language="English" group-title="Cricket",ENG | Philippines Vs Thailand
+https://in-mc-vod.fancode.com/mumbai/4251678_english_hls_543809279e37563_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
