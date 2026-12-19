@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 19-12-2026 16:20
+#DATE:- 19-12-2026 16:25
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -14,6 +14,9 @@ https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e617881_1ta-di_
 
 #EXTINF:-1 tvg-id="4251272" tvg-name="Sydney Thunder Vs Sydney Sixers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251272_53175_THU_SIX_fc-app_1797426127358.jpg" tvg-language="English" group-title="Cricket",ENG | Sydney Thunder Vs Sydney Sixers
 https://in-mc-vod.fancode.com/mumbai/4251272_english_hls_820d3ef11b70036_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251362" tvg-name="Belgium Vs Netherlands" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" tvg-language="English" group-title="Hockey",ENG | Belgium Vs Netherlands
+https://in-mc-vod.fancode.com/mumbai/4251362_english_hls_97f3c1e61199863_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251653" tvg-name="Jwala Kings Vs Ganga Warriors" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251653_53191_JWK_GAW_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Jwala Kings Vs Ganga Warriors
 https://in-mc-vod.fancode.com/mumbai/4251653_english_hls_ee0fb0c08554910_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
