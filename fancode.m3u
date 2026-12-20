@@ -1,16 +1,10 @@
 #EXTM3U
-#DATE:- 20-12-2026 22:20
+#DATE:- 20-12-2026 22:25
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1 tvg-id="4247729" tvg-name="Rc Celta Vs Atletico De Madrid" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247729_53004_CEV_ATM_FC-App.png" tvg-language="English" group-title="Football",ENG | Rc Celta Vs Atletico De Madrid
 https://in-mc-vod.fancode.com/mumbai/4247729_english_hls_0b6d4423cc18554_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4250788" tvg-name="Liverpool Women Vs Crystal Palace Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250788_53038_LIV-W_CP-W_fc-app.jpg" tvg-language="English" group-title="Football",ENG | Liverpool Women Vs Crystal Palace Women
-https://in-mc-vod.fancode.com/mumbai/4250788_english_hls_d9b090fe0399443_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4250789" tvg-name="Manchester United Women Vs Tottenham Hotspur Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250789_53038_MUN-W_TOT-W_fc-app.jpg" tvg-language="English" group-title="Football",ENG | Manchester United Women Vs Tottenham Hotspur Women
-https://in-mc-vod.fancode.com/mumbai/4250789_english_hls_54d29e455c10549_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250884" tvg-name="Al Nassr Fc Vs Al Kholood Club" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Al-Nassr-semi-webtv.png" tvg-language="English" group-title="Football",ENG | Al Nassr Fc Vs Al Kholood Club
 https://in-mc-vod.fancode.com/mumbai/4250884_english_hls_385ef85fbe9045_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -21,5 +15,5 @@ https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_
 #EXTINF:-1 tvg-id="4251114" tvg-name="Muscat Thunderers Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251114_53163_MAT_MFR_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Muscat Thunderers Vs Yalla Shabab Giants
 https://in-mc-vod.fancode.com/mumbai/4251114_english_hls_18a30776d428917_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251621" tvg-name="Albacete Vs Rcd Mallorca" tvg-logo="https://images.fancode.com/aig/match/v1797164445600/4251621_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Albacete Vs Rcd Mallorca
-https://in-mc-vod.fancode.com/mumbai/4251621_english_hls_9193b9e37613039_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251435" tvg-name="Spain Women Vs Netherlands Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251435_53183_SPA-W_NED-W_FC-WEB.jpg" tvg-language="English" group-title="Hockey",ENG | Spain Women Vs Netherlands Women
+https://in-mc-vod.fancode.com/mumbai/4251435_english_hls_498120f3e253661_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
