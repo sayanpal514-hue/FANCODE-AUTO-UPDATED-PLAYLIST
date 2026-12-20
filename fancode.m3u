@@ -1,10 +1,13 @@
 #EXTM3U
-#DATE:- 20-12-2026 22:30
+#DATE:- 20-12-2026 22:35
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1 tvg-id="4247729" tvg-name="Rc Celta Vs Atletico De Madrid" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247729_53004_CEV_ATM_FC-App.png" tvg-language="English" group-title="Football",ENG | Rc Celta Vs Atletico De Madrid
 https://in-mc-vod.fancode.com/mumbai/4247729_english_hls_0b6d4423cc18554_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4247736" tvg-name="Deportivo Alaves Vs Elche Cf" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247736_53004_ALA_ELC_FC-App.png" tvg-language="English" group-title="Football",ENG | Deportivo Alaves Vs Elche Cf
+https://in-mc-vod.fancode.com/mumbai/4247736_english_hls_73d39d881744511_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250884" tvg-name="Al Nassr Fc Vs Al Kholood Club" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Al-Nassr-semi-webtv.png" tvg-language="English" group-title="Football",ENG | Al Nassr Fc Vs Al Kholood Club
 https://in-mc-vod.fancode.com/mumbai/4250884_english_hls_385ef85fbe9045_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
