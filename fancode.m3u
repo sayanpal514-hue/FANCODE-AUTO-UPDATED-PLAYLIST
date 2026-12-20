@@ -1,16 +1,10 @@
 #EXTM3U
-#DATE:- 21-12-2026 01:30
+#DATE:- 21-12-2026 01:35
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1 tvg-id="4247732" tvg-name="Deportivo De La Coruna Vs Real Madrid" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247732_53004_COR_RM_FC-App.png" tvg-language="English" group-title="Football",ENG | Deportivo De La Coruna Vs Real Madrid
 https://in-mc-vod.fancode.com/mumbai/4247732_english_hls_f5601f557c85953_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4247734" tvg-name="Getafe Cf Vs Levante" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247734_53004_GEF_LET_FC-App.png" tvg-language="English" group-title="Football",ENG | Getafe Cf Vs Levante
-https://in-mc-vod.fancode.com/mumbai/4247734_english_hls_2ab0b0743d65657_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4247736" tvg-name="Deportivo Alaves Vs Elche Cf" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247736_53004_ALA_ELC_FC-App.png" tvg-language="English" group-title="Football",ENG | Deportivo Alaves Vs Elche Cf
-https://in-mc-vod.fancode.com/mumbai/4247736_english_hls_73d39d881744511_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250622" tvg-name="Ny Vs Atl" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/9_web.png" tvg-language="English" group-title="Golf",ENG | Ny Vs Atl
 https://in-mc-vod.fancode.com/mumbai/4250622_english_hls_a7eb4b2d0d92810_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
