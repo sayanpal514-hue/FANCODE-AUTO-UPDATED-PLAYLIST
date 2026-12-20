@@ -1,5 +1,5 @@
 #EXTM3U
-#DATE:- 20-12-2026 17:25
+#DATE:- 20-12-2026 17:30
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
@@ -14,9 +14,6 @@ https://in-mc-vod.fancode.com/mumbai/4251113_english_hls_8d3ab7325151841_1ta-di_
 
 #EXTINF:-1 tvg-id="4251128" tvg-name="England Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="Cricket",ENG | England Vs South Africa
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e652929_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251273" tvg-name="Hobart Hurricanes Vs Perth Scorchers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251273_53175_SCO_HUR_fc-app_1797426126766.jpg" tvg-language="English" group-title="Cricket",ENG | Hobart Hurricanes Vs Perth Scorchers
-https://in-mc-vod.fancode.com/mumbai/4251273_english_hls_a38877e5d771197_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251434" tvg-name="Germany Women Vs Belgium Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251434_53183_GER-W_BEL-W_FC-App.jpg" tvg-language="English" group-title="Hockey",ENG | Germany Women Vs Belgium Women
 https://in-mc-vod.fancode.com/mumbai/4251434_english_hls_854c36717a65711_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
