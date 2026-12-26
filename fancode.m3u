@@ -1,7 +1,10 @@
 #EXTM3U
-#DATE:- 26-12-2026 14:20
+#DATE:- 26-12-2026 14:25
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
+
+#EXTINF:-1 tvg-id="4249880" tvg-name="Western Sydney Wanderers Vs Newcastle Jets" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg" tvg-language="English" group-title="Football",ENG | Western Sydney Wanderers Vs Newcastle Jets
+https://in-mc-vod.fancode.com/mumbai/4249880_english_hls_1e1bf61aa051731_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251129" tvg-name="South Africa Vs England" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="Cricket",ENG | South Africa Vs England
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc3172189_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
