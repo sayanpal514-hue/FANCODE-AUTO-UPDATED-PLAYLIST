@@ -1,10 +1,13 @@
 #EXTM3U
-#DATE:- 27-12-2026 14:20
+#DATE:- 27-12-2026 14:25
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1 tvg-id="4249881" tvg-name="Melbourne City Vs Auckland" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249881_53101_MLC_AFC_fc-Web_1792223292254.jpg" tvg-language="English" group-title="Football",ENG | Melbourne City Vs Auckland
 https://in-mc-vod.fancode.com/mumbai/4249881_english_hls_e64675073576642_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4249882" tvg-name="Adelaide United Vs Central Coast Mariners" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249882_53101_ADL_CCM_fc-Web_1792223294390.jpg" tvg-language="English" group-title="Football",ENG | Adelaide United Vs Central Coast Mariners
+https://in-mc-vod.fancode.com/mumbai/4249882_english_hls_80c6ad0ab443209_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251129" tvg-name="South Africa Vs England" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="Cricket",ENG | South Africa Vs England
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
