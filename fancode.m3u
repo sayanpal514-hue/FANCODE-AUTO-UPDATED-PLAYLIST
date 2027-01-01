@@ -1,7 +1,10 @@
 #EXTM3U
-#DATE:- 01-01-2027 13:20
+#DATE:- 01-01-2027 13:25
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
+
+#EXTINF:-1 tvg-id="4249888" tvg-name="Western Sydney Wanderers Vs Macarthur" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249888_53101_SYW_MAC_fc-Web_1792223292310.jpg" tvg-language="English" group-title="Football",ENG | Western Sydney Wanderers Vs Macarthur
+https://in-mc-vod.fancode.com/mumbai/4249888_english_hls_385ce4217062855_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251285" tvg-name="Sydney Sixers Vs Melbourne Renegades" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251285_53175_REN_SIX_fc-app_1797426126823.jpg" tvg-language="English" group-title="Cricket",ENG | Sydney Sixers Vs Melbourne Renegades
 https://in-mc-vod.fancode.com/mumbai/4251285_english_hls_f7bcc6aca390044_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
